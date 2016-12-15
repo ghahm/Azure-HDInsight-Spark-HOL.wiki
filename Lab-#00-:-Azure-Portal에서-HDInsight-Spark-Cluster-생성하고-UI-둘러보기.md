@@ -15,4 +15,6 @@
 
 ## 6. 추후 해당 클러스트를 동일한 구성으로 재생성이 필요한 경우 Automation scrpt 저장하기
       (재생성 방법은 'Lab #07 : Azure Template을 활용한 HDInsight Cluster 생성하기' 참조)
+
+## 7. (추가할 것) UI 둘러보기
 ![](https://github.com/gsham73/mydemocontents/blob/master/CreateSpark-05.jpg)
