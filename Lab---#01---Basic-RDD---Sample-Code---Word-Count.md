@@ -4,7 +4,6 @@
 * Spark RDD 및 RDD 기본 함수 (map, flatMap)
 
 ## (2) 준비 사항
-* 테스트를 위한 Azure Storage Account 및 Data Container 생성
 * Microsoft Azure Storage Explorer 설치
  
   [Windows 버전](https://go.microsoft.com/fwlink/?LinkId=708343)
@@ -13,3 +12,4 @@
 
   [Linux 버전](https://go.microsoft.com/fwlink/?LinkId=722418)
 
+* 테스트를 위한 Azure Storage Account 및 Data Container 생성
