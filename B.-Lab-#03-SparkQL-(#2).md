@@ -9,4 +9,4 @@
 * B. Lab - #1과  동일
 
 ## (3) Azure Portal에서 생성된 Cluster의 Jupyter 실행
-* Jupyter 실행 후, github내 Code 탭의 'Lab - #03 - SparkQL - #2 '을 참고하여 Lab 시작
+* Jupyter 실행 후, github내 Code 탭의 'Lab - #03 - SparkQL - #2'을 참고하여 Lab 시작
