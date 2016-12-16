@@ -1,6 +1,6 @@
 ## (1) Lab 목표
 * '운항 편수 Top 10 항공사 조회' 분석 요건의 Spark Application을 Jupyter 환경에서 구현
-  ('B. Lab #02 Advanced RDD Programming (#1)'과 동일 요건을 DafaFrame과 SparkQL로 구현하고 구현 방법의 차이를 비교)
+* 'B. Lab #02 Advanced RDD Programming (#1)'과 동일 요건을 DafaFrame과 SparkQL로 구현하고 구현 방법의 차이를 비교
 * Spark DataFrame 및 관련 대표 함수 이해하기
 * Spark 임시 테이블 이해하기
 * Spark Query 환경 비교 - %%sql Magic과 sqlContext
