@@ -1,5 +1,5 @@
 ## (1) Lab 목표
-* 운항 편수 Top 10 항공사 조회 분석 요건의 Spark Application을 Jupyter 환경에서 구현
+* '운항 편수 Top 10 항공사 조회' 분석 요건의 Spark Application을 Jupyter 환경에서 구현
 * Spark RDD 및 RDD 대표 함수 이해하기
 
 ## (2) 준비 사항
