@@ -8,3 +8,6 @@
 
 ## (3) Azure Portal에서 생성된 Cluster의 Jupyter 실행
 * Jupyter 실행 후, github내 Code 탭의 'Lab - #05 - Caching Data with Spark'을 참고하여 Lab 시작
+
+## (4) Spark Web UI에서 Storage 현황 조회
+* Spark persistence 함수 (Cache or persist) 실행 후, Spark Web UI에서 Storag 클릭
