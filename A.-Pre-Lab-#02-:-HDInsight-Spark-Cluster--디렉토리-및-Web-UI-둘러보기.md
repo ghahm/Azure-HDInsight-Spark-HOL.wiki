@@ -1,6 +1,6 @@
 ## 1. HDInsight의 Directory 구조
 ### 준비 사항
-* Microsoft Azure Storage Explorer 설치
+* Microsoft Azure Storage Explorer 설치 (Optional)
  
   [Windows 버전](https://go.microsoft.com/fwlink/?LinkId=708343)
 
