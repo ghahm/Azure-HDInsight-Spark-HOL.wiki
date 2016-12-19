@@ -6,7 +6,7 @@
 * B. Lab - #1과  동일
 * Linux SSH 접속 (Putty 등의 텔넷 클라이언트를 이용하여 SSH 접속 / Spark Cluster 접속 정보는 아래의 Azure Portal 그림 참조)
 
-![](https://github.com/gsham73/mydemocontents/blob/master/Azure-HDI-SSH.jpg)
+![](https://github.com/ghahm/Azure-HDInsight-Spark-HOL-1/blob/master/Contents/Azure-HDI-SSH.jpg)
 
 ## (3) Shell 환경에서 Spark Application 실행
 * SSH로 Head Node에 접속
