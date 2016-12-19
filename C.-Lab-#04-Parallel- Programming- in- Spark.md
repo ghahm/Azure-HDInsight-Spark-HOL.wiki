@@ -4,7 +4,7 @@ tasks._**
 ### 1. Spark Coding 및 Application 실행
 ### 2. Spark Web UI 확인
 * Stage를 클릭하여 task 조회
-* DAG Visualization 조회 - Job DAG Visualization
+* DAG(Direct Acyclic Graph) Visualization 조회 - Job DAG Visualization
 
 ![](https://github.com/ghahm/Azure-HDInsight-Spark-HOL-1/blob/master/Contents/Lab-04-ParallelProgramming-Job-01.jpg)
 
