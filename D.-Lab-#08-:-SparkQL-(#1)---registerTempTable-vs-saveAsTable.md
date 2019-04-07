@@ -9,3 +9,4 @@
 
 ## (3) Azure Portal에서 생성된 Cluster의 Jupyter 실행
 * Jupyter 실행 후, github내 Code 탭의 'Lab - #08 - SparkQL - #1 - registerTempTable vs saveAsTable'을 참고하여 Lab 시작
+* [Lab #08 : SparkQL (#1)   registerTempTable vs saveAsTable](https://github.com/ghahm/Azure-HDInsight-Spark-HOL/blob/master/Code/Lab%20-%20%2308%20-%20SparkQL%20-%20%231%20-%20registerTempTable%20vs%20saveAsTable)
