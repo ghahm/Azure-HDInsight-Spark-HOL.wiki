@@ -11,3 +11,4 @@
 
 ## (4) Spark Web UI에서 Storage 현황 조회
 * Spark persistence 함수 (Cache or persist) 실행 후, Spark Web UI에서 Storag 클릭
+* [Lab #05 : Caching Data with Spark](https://github.com/ghahm/Azure-HDInsight-Spark-HOL/blob/master/Code/Lab%20-%20%2305%20-%20Caching%20Data%20with%20Spark)
