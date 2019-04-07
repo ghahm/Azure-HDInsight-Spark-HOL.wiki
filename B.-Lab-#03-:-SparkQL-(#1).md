@@ -10,3 +10,4 @@
 
 ## (3) Azure Portal에서 생성된 Cluster의 Jupyter 실행
 * Jupyter 실행 후, github내 Code 탭의 'Lab - #03 - SparkQL - #1'을 참고하여 Lab 시작
+* [Lab #03 : SparkQL (#1)](https://github.com/ghahm/Azure-HDInsight-Spark-HOL/blob/master/Code/Lab%20-%20%2303%20-%20SparkQL%20-%20%231)
