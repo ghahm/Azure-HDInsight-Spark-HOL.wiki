@@ -14,4 +14,4 @@
 * 5번째 라인 baseRdd = sc.textFile() 앞에 아래 코드 추가 (pyspark shell 모드 실행을 위해) conf = SparkConf().setAppName("[App Name 추가]") # only for pyspark-shell sc = SparkContext(conf=conf) # only for pyspark-shell
 * vi 저장 후 종료
 * 실행 : spark-submit --master yarn --deploy-mode cluster ./WordCount.py
-
+* [Lab #06 : Build  and  Submit  an  Application  to  YARN (Shell에서 실행하기)](https://github.com/ghahm/Azure-HDInsight-Spark-HOL/blob/master/Code/Lab%20-%20%2306%20-%20Build%20%C2%A0and%20%C2%A0Submit%20%C2%A0an%20%C2%A0Application%20%C2%A0to%20%C2%A0YARN%20(Shell에서%20실행하기))
