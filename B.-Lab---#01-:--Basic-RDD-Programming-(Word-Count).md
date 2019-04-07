@@ -18,4 +18,4 @@
 
 ## (3) Azure Portal에서 생성된 Cluster의 Jupyter 실행
 * Jupyter 실행 후, github내 Code 탭의 'Lab - #01'을 참고하여 Lab 시작
-* [Lab - #01 - Basic RDD Programming - Sample Code - Word Count](https://github.com/ghahm/Azure-HDInsight-Spark-HOL/blob/master/Code/Lab%20-%20%2301%20-%20Basic%20RDD%20Programming%20-%20Sample%20Code%20-%20Word%20Count)
+* [Lab #01 : Basic RDD Programming (Word Count)](https://github.com/ghahm/Azure-HDInsight-Spark-HOL/blob/master/Code/Lab%20-%20%2301%20-%20Basic%20RDD%20Programming%20-%20Sample%20Code%20-%20Word%20Count)
