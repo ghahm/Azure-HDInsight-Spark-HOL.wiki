@@ -16,3 +16,4 @@ tasks._**
 
 ![](https://github.com/ghahm/Azure-HDInsight-Spark-HOL-1/blob/master/Contents/Lab-04-ParallelProgramming-02.jpg)
 
+* [Lab #04 : Parallel  Programming  in  Spark](https://github.com/ghahm/Azure-HDInsight-Spark-HOL/blob/master/Code/Lab%20-%20%2304%20-%20Parallel%20%C2%A0Programming%20%C2%A0in%20%C2%A0Spark)
